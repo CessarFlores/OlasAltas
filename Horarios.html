@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Horarios - Olas Altas</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, Helvetica, sans-serif;
+        background-image: url("fondo 4.jpg");
+        background-size: cover;
+        background-position: center;
+        background-attachment: fixed;
+        color: white;
+    }
+
+    nav {
+        display: flex;
+        justify-content: center;
+        gap: 30px;
+        padding: 20px;
+        background: rgba(0,0,0,0.8);
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+    }
+
+    nav a {
+        color: white;
+        text-decoration: none;
+        font-weight: bold;
+    }
+
+    nav a:hover {
+        text-decoration: underline;
+    }
+
+    .overlay {
+        background: rgba(0,0,0,0.6);
+        min-height: 100vh;
+        padding: 40px;
+    }
+
+    header {
+        text-align: center;
+        margin-bottom: 40px;
+    }
+
+    header img {
+        max-width: 250px;
+        height: auto;
+    }
+
+    h1 {
+        font-size: 50px;
+        margin: 0;
+    }
+
+    p {
+        margin-top: 10px;
+        color: #ddd;
+    }
+
+    
+    .layout-principal {
+        display: flex;
+        flex-wrap: wrap;
+        max-width: 1200px;
+        margin: auto;
+        gap: 30px;
+        align-items: flex-start;
+    }
+
+    .columna-izquierda {
+        flex: 2;
+        min-width: 320px;
+    }
+
+    .columna-derecha {
+        flex: 1;
+        min-width: 300px;
+    }
+
+    
+    .anuncio-fijo {
+        position: sticky;
+        top: 100px;
+        background: rgba(0, 50, 120, 0.2);
+        padding: 20px;
+        border-radius: 15px;
+        border: 2px solid #0056b3;
+        text-align: center;
+        box-sizing: border-box;
+        transition: transform 0.3s;
+    }
+
+    .anuncio-fijo:hover {
+        background: rgba(0, 50, 120, 0.3);
+        transform: translateY(-5px);
+    }
+
+    .anuncio-link {
+        display: block;
+        text-decoration: none;
+        margin: 15px 0;
+    }
+
+    .anuncio-link img {
+        width: 100%;
+        height: auto;
+        border-radius: 10px;
+        display: block;
+    }
+
+   
+    .tabla-horarios {
+        width: 100%;
+        border-collapse: collapse;
+        background-color: rgba(255,255,255,0.05);
+        border-radius: 10px;
+        overflow: hidden;
+        box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+    }
+
+    .tabla-horarios th {
+        font-size: 22px;
+        padding: 18px;
+        background-color: #ff3c00;
+    }
+
+    .tabla-horarios td {
+        padding: 15px;
+        font-size: 18px;
+        border-bottom: 1px solid rgba(255,255,255,0.1);
+        text-align: center;
+    }
+
+    .sucursales {
+        margin-top: 50px;
+    }
+
+    .sucursal {
+        margin: 20px 0;
+        padding: 25px;
+        border-radius: 15px;
+        background: rgba(255,255,255,0.08);
+        border-left: 5px solid #ff3c00;
+    }
+
+    .sucursal h3 {
+        margin: 0 0 10px 0;
+        color: #ffcc00;
+        font-size: 22px;
+    }
+
+    footer {
+        text-align: center;
+        margin-top: 60px;
+        padding-bottom: 20px;
+        font-size: 14px;
+        color: #aaa;
+    }
+
+    /* Ajuste para móviles */
+    @media (max-width: 850px) {
+        .layout-principal {
+            flex-direction: column;
+        }
+        .anuncio-fijo {
+            position: relative;
+            top: 0;
+        }
+    }
+</style>
+</head>
+
+<body>
+
+<nav>
+    <a href="index.html">Inicio</a>
+    <a href="menu.html">Menú</a>
+    <a href="horarios.html">Horarios</a>
+    <a href="Eventos.html">Eventos</a>
+    <a href="galeria.html">Galería</a>
+    <a href="contacto.html">Contacto</a>
+</nav>
+
+<div class="overlay">
+
+    <header>
+        <a href="index.html"><img src="Logo Olas Altas.png" alt="Logo Olas Altas"></a>
+        <h1>Horarios</h1>
+        <p>Disfruta los mejores mariscos en el momento justo</p>
+    </header>
+
+    <div class="layout-principal">
+        
+        <main class="columna-izquierda">
+            <table class="tabla-horarios">
+                <thead>
+                    <tr>
+                        <th>Día</th>
+                        <th>Horario</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>Lunes</td><td>11:00 am - 9:00 pm</td></tr>
+                    <tr><td>Martes</td><td>11:00 am - 9:00 pm</td></tr>
+                    <tr><td>Miércoles</td><td>11:00 am - 9:00 pm</td></tr>
+                    <tr><td>Jueves</td><td>11:00 am - 10:00 pm</td></tr>
+                    <tr><td>Viernes</td><td>11:00 am - 11:00 pm</td></tr>
+                    <tr><td>Sábado</td><td>10:00 am - 11:00 pm</td></tr>
+                    <tr><td>Domingo</td><td>10:00 am - 8:00 pm</td></tr>
+                </tbody>
+            </table>
+
+            <div class="sucursales">
+                <h2 style="border-bottom: 2px solid #ff3c00; display: inline-block; padding-bottom: 5px;">Nuestras Sucursales</h2>
+                
+                <div class="sucursal">
+                    <h3>Sucursal Mezquital</h3>
+                    <p>Boulevard Independencia, Fraccionamiento El Mezquital 1053,<br>32576 Juárez, Chih.</p>
+                    <p><strong>Teléfono:</strong> 6568163957</p>
+                </div>
+
+                <div class="sucursal">
+                    <h3>Sucursal Manuel Valdez</h3>
+                    <p>Henequén 401, Manuel Valdez,<br>32590 Juárez, Chih.</p>
+                    <p><strong>Teléfono:</strong> +52 656 645 3131</p>
+                </div>
+            </div>
+        </main>
+
+        <aside class="columna-derecha">
+            <div class="anuncio-fijo">
+                <small style="color: #00aaff; font-weight: bold; letter-spacing: 1px;">PATROCINADO POR</small>
+                <h3 style="margin: 10px 0; color: #fff;">Banco Noris</h3>
+                
+                <a href="https://mireyazuniga.github.io/Banco-Noris/" target="_blank" class="anuncio-link">
+                    <img src="Publicidad Banco Noris.png" alt="Publicidad Banco Noris">
+                </a>
+                
+                <p style="font-size: 15px;">Aprovecha nuestras promociones exclusivas pagando con tus tarjetas Noris.</p>
+                <hr style="border: 0; border-top: 1px solid rgba(255,255,255,0.1); margin: 15px 0;">
+                
+                <a href="https://mireyazuniga.github.io/Banco-Noris/" target="_blank" style="font-size: 13px; color: #00aaff; text-decoration: none; font-weight: bold;">
+                    Visitar sitio oficial del Banco →
+                </a>
+            </div>
+        </aside>
+
+    </div>
+
+    <footer>
+        <p>© 2026 Restaurante Olas Altas</p>
+    </footer>
+
+</div>
+
+</body>
+</html>

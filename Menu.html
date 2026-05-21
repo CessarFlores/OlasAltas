@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menú - Olas Altas</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-image: url("fondo 3.jpg");
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed; 
+            color: white;
+        }
+
+        /* Navegación */
+        nav {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+            padding: 15px;
+            background: rgba(0,0,0,0.9);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            transition: color 0.3s;
+            text-transform: uppercase;
+            font-size: 14px;
+        }
+
+        nav a:hover {
+            color: #ffcc00;
+        }
+
+        /* Promo Bar */
+        .promo-bar {
+            background: #ff3c00;
+            color: white;
+            padding: 8px 0;
+            font-weight: bold;
+            font-size: 16px;
+            border-bottom: 2px solid #ffcc00;
+            overflow: hidden;
+        }
+
+        /* Capa oscura de fondo */
+        .overlay {
+            background: rgba(0,0,0,0.65);
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        header img {
+            max-width: 100%;
+            height: auto;
+            margin-bottom: 10px;
+        }
+
+        h1 {
+            font-size: 40px;
+            margin: 10px 0;
+            color: #ffcc00;
+            text-transform: uppercase;
+        }
+
+        /* Contenedor del Menú */
+        .menu-container {
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        .seccion {
+            margin-bottom: 40px;
+            background: rgba(255, 255, 255, 0.05);
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        h2 {
+            border-left: 5px solid #ff3c00;
+            padding-left: 15px;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+            color: #ffcc00;
+        }
+
+        .menu {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+        }
+
+        .platillo {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+            padding: 10px 0;
+        }
+
+        .nombre {
+            font-size: 18px;
+            font-weight: bold;
+            color: #fff;
+        }
+
+        .descripcion {
+            font-size: 14px;
+            color: #bbb;
+            margin-top: 5px;
+        }
+
+        .precio {
+            font-size: 18px;
+            font-weight: bold;
+            color: #ffcc00;
+            margin-left: 15px;
+        }
+
+        /* Video */
+        .video-seccion {
+            text-align: center;
+            margin-top: 50px;
+            padding: 20px;
+            background: rgba(0, 0, 0, 0.4);
+            border-radius: 15px;
+        }
+
+        video {
+            width: 100%;
+            max-width: 800px;
+            border: 2px solid #ff3c00;
+            border-radius: 10px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px 0;
+            font-size: 14px;
+            opacity: 0.8;
+        }
+
+        /* Ajustes para móviles */
+        @media (max-width: 600px) {
+            h1 { font-size: 30px; }
+            .overlay { padding: 10px; }
+            nav { gap: 10px; }
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav>
+        <a href="index.html">Inicio</a>
+        <a href="Menu.html">Menú</a>
+        <a href="horarios.html">Horarios</a>
+        <a href="Eventos.html">Eventos</a>
+        <a href="galeria.html">Galería</a>
+        <a href="contacto.html">Contacto</a>
+    </nav>
+
+    <div class="promo-bar">
+        <marquee behavior="scroll" direction="left">
+            🔥 ¡PROMO DE HOY! Ceviche Mixto al 2x1 de 2pm a 5pm 🔥 Aprovecha nuestros paquetes de eventos desde $2,000 🔥 ¡Visítanos en Sucursal Mezquital y Manuel Valdez! 🔥
+        </marquee>
+    </div>
+
+    <div class="overlay">
+
+        <header>
+            <a href="index.html">
+                <img src="Logo Olas Altas.png" alt="Logo Olas Altas" width="250">
+            </a>
+            <h1>Nuestro Menú</h1>
+            <p>Restaurante de Mariscos Olas Altas</p>
+        </header>
+
+        <main class="menu-container">
+
+            <section class="seccion">
+                <h2>Ceviches</h2>
+                <div class="menu">
+                    <div class="platillo">
+                        <div>
+                            <div class="nombre">Ceviche de Camarón</div>
+                            <div class="descripcion">Camarón fresco con limón, tomate y cilantro.</div>
+                        </div>
+                        <div class="precio">$140</div>
+                    </div>
+                    <div class="platillo">
+                        <div>
+                            <div class="nombre">Ceviche Mixto</div>
+                            <div class="descripcion">Camarón, pulpo y pescado.</div>
+                        </div>
+                        <div class="precio">$160</div>
+                    </div>
+                    <div class="platillo">
+                        <div>
+                            <div class="nombre">Ceviche de Pescado</div>
+                            <div class="descripcion">Marinado en limón con verduras.</div>
+                        </div>
+                        <div class="precio">$130</div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="seccion">
+                <h2>Platos Fuertes</h2>
+                <div class="menu">
+                    <div class="platillo">
+                        <div>
+                            <div class="nombre">Camarones Empanizados</div>
+                            <div class="descripcion">Crujientes con arroz y ensalada.</div>
+                        </div>
+                        <div class="precio">$220</div>
+                    </div>
+                    <div class="platillo">
+                        <div>
+                            <div class="nombre">Camarones a la Diabla</div>
+                            <div class="descripcion">Salsa picante especial.</div>
+                        </div>
+                        <div class="precio">$210</div>
+                    </div>
+                    <div class="platillo">
+                        <div>
+                            <div class="nombre">Filete Empanizado</div>
+                            <div class="descripcion">Con arroz y ensalada.</div>
+                        </div>
+                        <div class="precio">$190</div>
+                    </div>
+                    <div class="platillo">
+                        <div>
+                            <div class="nombre">Pulpo a la Parrilla</div>
+                            <div class="descripcion">A la parrilla con guarnición.</div>
+                        </div>
+                        <div class="precio">$230</div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="seccion">
+                <h2>Bebidas</h2>
+                <div class="menu">
+                    <div class="platillo">
+                        <div class="nombre">Agua de Jamaica</div>
+                        <div class="precio">$35</div>
+                    </div>
+                    <div class="platillo">
+                        <div class="nombre">Horchata</div>
+                        <div class="precio">$35</div>
+                    </div>
+                    <div class="platillo">
+                        <div class="nombre">Refresco</div>
+                        <div class="precio">$30</div>
+                    </div>
+                </div>
+            </section>
+
+            <div class="video-seccion">
+                <h2>Nuestra Especialidad</h2>
+                <p>Disfruta de la frescura en cada plato</p>
+                <video controls>
+                  <source src="Diseño sin título.mp4" type="video/mp4">
+                  Tu navegador no soporta videos.
+                </video>
+            </div>
+
+        </main>
+
+        <footer>
+            <p>&copy; 2026 Olas Altas | Los mejores mariscos de la ciudad</p>
+        </footer>
+
+    </div>
+
+</body>
+</html>

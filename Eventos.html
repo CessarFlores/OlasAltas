@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Eventos - Olas Altas</title>
+
+<style>
+    body{
+        margin:0;
+        font-family: Arial, Helvetica, sans-serif;
+        background-image: url("fondo 3.jpg");
+        background-size: cover;
+        background-position: center;
+        background-attachment: fixed;
+        color: white;
+    }
+
+    nav{
+        display:flex;
+        justify-content:center;
+        gap:30px;
+        padding:20px;
+        background: rgba(0,0,0,0.6);
+    }
+
+    nav a{
+        color:white;
+        text-decoration:none;
+        font-weight:bold;
+    }
+
+    nav a:hover{
+        text-decoration:underline;
+    }
+
+    .overlay{
+        background: rgba(0,0,0,0.6);
+        min-height: 100vh;
+        padding: 40px;
+    }
+
+    header{
+        text-align:center;
+        margin-bottom:40px;
+    }
+
+    h1{
+        font-size:45px;
+        margin:0;
+    }
+
+    p{
+        color:#ddd;
+    }
+
+   
+    .layout-eventos {
+        display: flex;
+        flex-wrap: wrap;
+        max-width: 1200px;
+        margin: auto;
+        gap: 20px;
+    }
+
+    .contenedor-paquetes {
+        flex: 2; 
+        min-width: 300px;
+    }
+
+    
+    .contenedor-publicidad {
+        flex: 1; 
+        min-width: 250px;
+    }
+
+    .anuncio-lateral {
+        background: rgba(255, 255, 255, 0.05);
+        padding: 15px;
+        border-radius: 12px;
+        border: 1px dashed #ffd700;
+        text-align: center;
+        position: sticky; 
+        top: 20px;
+    }
+
+    .anuncio-horizontal {
+        width: 100%;
+        margin-bottom: 30px;
+        text-align: center;
+        background: rgba(0, 0, 0, 0.4);
+        padding: 10px;
+        border-radius: 12px;
+    }
+
+    .anuncio-img {
+        max-width: 100%;
+        height: auto;
+        border-radius: 8px;
+        display: block;
+        margin: 10px auto;
+    }
+
+    .tag-publi {
+        font-size: 10px;
+        color: #aaa;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        display: block;
+        margin-bottom: 5px;
+    }
+
+    .card{
+        margin-bottom:25px;
+        padding:25px;
+        border-radius:12px;
+        background: rgba(255,255,255,0.08);
+    }
+
+    .card h2{
+        margin-bottom:10px;
+    }
+
+    .precio{
+        font-size:22px;
+        color:#ffd700;
+        margin-bottom:15px;
+    }
+
+    ul{
+        margin-left:20px;
+        line-height:1.6;
+    }
+
+    footer{
+        text-align:center;
+        margin-top:50px;
+        font-size:14px;
+    }
+
+   
+    @media (max-width: 800px) {
+        .layout-eventos {
+            flex-direction: column;
+        }
+    }
+</style>
+</head>
+
+<body>
+
+<nav>
+    <a href="index.html">Inicio</a>
+    <a href="menu.html">Menú</a>
+    <a href="horarios.html">Horarios</a>
+    <a href="Eventos.html">Eventos</a>
+    <a href="galeria.html">Galería</a>
+    <a href="contacto.html">Contacto</a>
+</nav>
+
+<div class="overlay">
+
+  <header>
+        <h1><a href="index.html"><img src="Logo Olas Altas.png" width="290" height="260"></a></h1>
+        <h1><span style="color: #ffd700">Eventos</span></h1>
+    <p>Paquetes para tus reuniones en Olas Altas</p>
+    </header>
+    <div class="layout-eventos">
+        
+        <div class="contenedor-paquetes">
+            <div class="card">
+                <h2>Paquete Básico</h2>
+                <div class="precio">$2,000</div>
+                <ul>
+                    <li>Buffet de mariscos (2 horas)</li>
+                    <li>Pulpo y variedad de mariscos</li>
+                    <li>Caldos y acompañamientos</li>
+                    <li>Servicio básico</li>
+                    <li>Ambiente familiar</li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <h2>Paquete Premium</h2>
+                <div class="precio">$3,500</div>
+                <ul>
+                    <li>Buffet completo (4 horas)</li>
+                    <li>Pescado, pulpo y camarón</li>
+                    <li>Ceviches y cocteles</li>
+                    <li>Bebidas incluidas</li>
+                    <li>Mejor atención y servicio</li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <h2>Paquete VIP Olas Altas</h2>
+                <div class="precio">$5,500</div>
+                <ul>
+                    <li>Buffet ilimitado (5 horas)</li>
+                    <li>Langosta, camarones premium y pulpo</li>
+                    <li>Barra de bebidas y cocteles</li>
+                    <li>Música ambiental</li>
+                    <li>Decoración para eventos</li>
+                    <li>Atención personalizada</li>
+                </ul>
+            </div>
+      </div>
+
+        <aside class="contenedor-publicidad">
+            <div class="anuncio-lateral">
+                <span class="tag-publi">Patrocinado</span>
+              <h3>¡Visítanos pronto!</h3>
+                <a href="Publicidad empresa.jpg">
+                <embed src="Publicidad empresa.jpg" width="194" height="148"></embed>
+                </a>
+                <p style="font-size: 14px;">Aprovecha nuestras promociones de temporada en bebidas.</p>
+            </div>
+        </aside>
+
+  </div>
+
+  <footer>
+    <p>© 2026 Restaurante Olas Altas</p>
+  </footer>
+
+</div>
+
+</body>
+</html>
